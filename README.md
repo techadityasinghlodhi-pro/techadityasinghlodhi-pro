@@ -1,40 +1,62 @@
 <div align="center">
 
-  <!-- Dynamic Futuristic Waving Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:6E40C9,100:00D4FF&height=210&section=header&text=Aditya%20Singh%20Lodhi&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Architect%20%7C%20Systems%20%26%20Hardware%20Builder&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Header Banner" />
+  <!-- Animated Heading & Role Bar -->
+  <h1>⚡ Aditya Singh Lodhi</h1>
+  <p><strong>B.Tech AI &amp; Data Science</strong> &nbsp;•&nbsp; <strong>ML, Systems &amp; Hardware Builder</strong></p>
 
-  <!-- Dynamic Typing Animation -->
-  <a href="https://github.com/techadityasinghlodhi-pro">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=00F5D4&center=true&vCenter=true&multiline=false&repeat=true&width=720&height=45&lines=B.Tech+AI+%26+Data+Science+%7C+First-Principles+Engineer;Building+Adaptive+ML+Systems%2C+Real-Time+Pipelines+%26+Edge+IoT;PyTorch+%E2%80%A2+FastAPI+%E2%80%A2+AWS+%E2%80%A2+ESP32+%E2%80%A2+Open+Source" alt="Typing SVG" />
+  <!-- Primary Animated Typing Stream -->
+  <a href="https://www.linkedin.com/in/aditya-singh-lodhi-48b28a380/">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=00F5D4&center=true&vCenter=true&multiline=false&repeat=true&width=740&height=42&lines=First-Principles+Engineer+%E2%80%A2+Python+%26+ML+Builder;Adaptive+ML+Systems%2C+Real-Time+Pipelines+%26+Edge+IoT;PyTorch+%E2%80%A2+SQL+%E2%80%A2+FastAPI+%E2%80%A2+AWS+%E2%80%A2+ESP32" alt="Typing SVG" />
   </a>
 
   <br/>
 
-  <!-- Sleek Minimalist Social & Telemetry Pill Bar -->
-  <p>
-    <a href="https://www.linkedin.com/in/aditya-singh-lodhi-48b28a380/">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    &nbsp;
-    <a href="https://github.com/techadityasinghlodhi-pro">
-      <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00F5D4" alt="GitHub" />
-    </a>
-    &nbsp;
-    <a href="mailto:techadityasinghlodhi@gmail.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    &nbsp;
-    <img src="https://komarev.com/ghpvc/?username=techadityasinghlodhi-pro&label=VIEWS&color=6E40C9&style=for-the-badge" alt="Profile Views" />
-  </p>
+  <!-- Secondary Animated Focus Ticker -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2600&pause=800&color=A78BFA&center=true&vCenter=true&multiline=false&repeat=true&width=640&height=30&lines=%5BACTIVE%5D+AMLPRS+Recommendation+Engine+%7C+DSA+%26+SQL;%5BTRACK%5D+AWS+Certified+ML+Engineer+-+Associate;%5BBUILDS%5D+ESP32+Sensors%2C+Automation+%26+Web+Systems" alt="Focus Ticker" />
+
+  <br/><br/>
+  <!-- Animated Neon Divider -->
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="3" alt="Animated Divider" />
 
 </div>
 
----
+<div align="center">
 
-<!-- Ergonomic 2-Column Bento Layout: System Architecture & Live Focus -->
+  <a href="https://www.linkedin.com/in/aditya-singh-lodhi-48b28a380/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="https://leetcode.com/u/adityasinghlodhi/">
+    <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=111827" alt="LeetCode" />
+  </a>
+  &nbsp;
+  <a href="https://www.hackerrank.com/profile/techadityasingh1">
+    <img src="https://img.shields.io/badge/HACKERRANK-2EC866?style=for-the-badge&logo=hackerrank&logoColor=111827" alt="HackerRank" />
+  </a>
+  &nbsp;
+  <a href="https://www.kaggle.com/adityasinghlodhi">
+    <img src="https://img.shields.io/badge/KAGGLE-20BEFF?style=for-the-badge&logo=kaggle&logoColor=111827" alt="Kaggle" />
+  </a>
+  &nbsp;
+  <a href="https://www.credly.com/users/aditya-singh-lodhi">
+    <img src="https://img.shields.io/badge/CREDLY-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" />
+  </a>
+  &nbsp;
+  <a href="mailto:techadityasinghlodhi@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+
+</div>
+
+
+
+## 🧠 Core Profile
+
 <table>
-  <tr>
-    <td width="54%" valign="top">
+<tr>
+<td width="52%" valign="top">
+
+```python
 
 ### ⚡ `aditya.config.py`
 
@@ -128,6 +150,13 @@ class AdityaSinghLodhi:
 
 <div align="center">
 
+  <!-- Live Status & Tech Stack Strip -->
+  <p>
+    <img src="https://img.shields.io/badge/Focus-AI%20%26%20ML%20Systems-00F5D4?style=for-the-badge&logo=python&logoColor=0D1117" alt="Focus" />
+    <img src="https://img.shields.io/badge/Builder-TypeScript%20%7C%20Python-6E40C9?style=for-the-badge&logo=typescript&logoColor=FFFFFF" alt="Stack" />
+    <img src="https://img.shields.io/badge/Mode-Shipping%20Daily-FF2E93?style=for-the-badge&logo=git&logoColor=FFFFFF" alt="Mode" />
+  </p>
+
   <!-- Snake Contribution Animation (Optional: works once GitHub Action is added, degrades cleanly) -->
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
@@ -137,13 +166,35 @@ class AdityaSinghLodhi:
 
   <br/><br/>
 
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=techadityasinghlodhi-pro&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=6E40C9" alt="GitHub Stats" />
-  &nbsp;
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=techadityasinghlodhi-pro&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4" alt="Top Languages" />
-
-  <br/><br/>
-
-  <img src="https://streak-stats.demolab.com/?user=techadityasinghlodhi-pro&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=6E40C9&currStreakLabel=00F5D4" alt="GitHub Streak" />
+  <!-- High-Contrast Framed Stats, Languages & Streak Grid -->
+<!-- Minimal Two-Column Stats & Languages + Centered Streak -->
+  <table>
+    <tr>
+      <td align="center" valign="middle" width="52%">
+        <img
+          src="https://github-readme-stats.vercel.app/api?username=techadityasinghlodhi-pro&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=6E40C9&text_color=C9D1D9&ring_color=00F5D4&cache_seconds=1800"
+          alt="Aditya Singh Lodhi's GitHub Stats"
+          width="100%"
+        />
+      </td>
+      <td align="center" valign="middle" width="48%">
+        <img
+          src="https://github-readme-stats.vercel.app/api/top-langs/?username=techadityasinghlodhi-pro&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&text_color=C9D1D9&cache_seconds=1800"
+          alt="Most Used Languages"
+          width="100%"
+        />
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center" valign="middle">
+        <img
+          src="https://streak-stats.demolab.com/?user=techadityasinghlodhi-pro&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=6E40C9&currStreakLabel=00F5D4&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E"
+          alt="GitHub Contribution Streak"
+          width="80%"
+        />
+      </td>
+    </tr>
+  </table>
 
 </div>
 
@@ -184,8 +235,12 @@ class AdityaSinghLodhi:
 
 <div align="center">
 
-  <p><i>"Understand how it works from the ground up, automate the repetitive parts, and keep shipping."</i></p>
+  <!-- Dynamic Typing Quote SVG -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3500&pause=1500&color=00F5D4&center=true&vCenter=true&width=720&lines=%22First+solve+the+problem.+Then%2C+write+the+code.%22;%22Build+systems+that+scale%2C+automate+what+repeats%2C+ship+daily.%22;%22From+raw+data+to+deployed+intelligence.%22" alt="Dynamic Engineering Quote" />
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:6E40C9,100:00D4FF&height=110&section=footer&text=Keep%20Building.%20Keep%20Iterating.&fontSize=22&fontColor=ffffff&fontAlignY=65" width="100%" alt="Footer Banner" />
+  <br/>
+
+  <!-- Sleek Dark-Cyan-Purple Gradient Footer Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:6E40C9,100:00F5D4&height=120&section=footer&text=Code.%20Train.%20Deploy.%20Repeat.&fontSize=24&fontColor=FFFFFF&fontAlignY=66&animation=twinkling" width="100%" alt="Footer Banner" />
 
 </div>
